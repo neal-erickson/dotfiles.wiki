@@ -9,6 +9,25 @@
 
 
 
-# Miscellaneous
+# Miscellaneous Applications
 
-- Window manager: Rectangle (replacement for Spectacle)
+- Rectangle - Handy free window manager (replacement for Spectacle)
+- [CheatSheet](https://www.mediaatelier.com/CheatSheet/) for displaying shortcuts
+
+# OS X Settings
+- Finder: Preferences: 
+  -Show all filename extensions
+  - Add 'nerickson' to sidebar
+  - Add '~/dev' to sidebar
+- General settings: 
+  - Always show scrollbars
+- Hot corners:
+  - bottom-right, mission control
+  - group similar windows 
+- Sound: Show in menu bar
+- Screenshots location
+  - Command + Shift + 5, click "Options", change location ([tutorial](https://www.maketecheasier.com/change-screenshot-save-folder-mac/))
+- Using Windows keyboard:
+  ` Change "Modifier Keys" to switch Option and Command to make it match the laptop keyboard (see [here](http://osxdaily.com/2018/01/31/use-windows-pc-keyboard-mac-remap-option-command-keys/))
+- Always show hidden files:
+  - Run: `defaults write com.apple.finder AppleShowAllFiles true; killall Finder`
