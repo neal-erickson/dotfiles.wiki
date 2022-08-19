@@ -9,6 +9,12 @@
 
 - Install [oh-my-zsh](https://ohmyz.sh/)
 
+# Programming
+
+- Install [nvm](https://github.com/nvm-sh/nvm)
+  - Don't use `homebrew` follow installation script
+
+
 # Miscellaneous Applications
 
 - Rectangle - Handy free window manager (replacement for Spectacle)
