@@ -8,6 +8,7 @@
 # Terminal
 
 - Install [oh-my-zsh](https://ohmyz.sh/)
+- Reference: https://zsh.sourceforge.io/Intro/intro_3.html
 
 # Programming
 
