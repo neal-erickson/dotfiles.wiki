@@ -1,3 +1,9 @@
+# Node
+
+- Install [nvm](https://github.com/nvm-sh/nvm)
+  - Don't use `homebrew` follow installation script
+- Install whatever versions needed via `nvm install <version>` (first installed becomes default)
+
 # Go
 
 - Install golang: `brew install go`
