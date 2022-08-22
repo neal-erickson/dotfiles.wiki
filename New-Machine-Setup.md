@@ -9,6 +9,17 @@
 
 - Install [oh-my-zsh](https://ohmyz.sh/)
 - Reference: https://zsh.sourceforge.io/Intro/intro_3.html
+- ssh-agent for Git setup (https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent#adding-your-ssh-key-to-the-ssh-agent)
+  - `ssh-add -K ~/.ssh/id_rsa`
+  - Note: change the path to where your id_rsa key is located.
+  - `ssh-add -A` (not needed if only one key used)
+  - Create (or edit if it exists) the following ~/.ssh/config file:
+```
+Host *
+  UseKeychain yes
+  AddKeysToAgent yes
+  IdentityFile ~/.ssh/id_rsa
+```
 
 # Programming
 
