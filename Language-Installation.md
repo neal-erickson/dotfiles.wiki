@@ -12,7 +12,13 @@
 
 # Java
 
-- TODO
+- Install `jenv` for multiple Java versions
+  - `brew install jenv`
+  - Add following to `.zshrc`:
+```
+export PATH="$HOME/.jenv/bin:$PATH"
+eval "$(jenv init -)"
+```
 - Maven
   - Homebrew installation: `brew install maven`
   - Make sure maven install location in path, e.g.: `/opt/homebrew/Cellar/maven/3.8.6`
