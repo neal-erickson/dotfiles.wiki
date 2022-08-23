@@ -33,6 +33,10 @@ Host *
   - Add '~/dev' to sidebar
 - General settings: 
   - Always show scrollbars
+- Mouse
+  - "Un-natural" scroll
+  - Secondary click: `click on right side`
+  - 5 pips tracking speed
 - Hot corners:
   - bottom-right, mission control
   - group similar windows 
