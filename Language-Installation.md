@@ -19,6 +19,13 @@
 export PATH="$HOME/.jenv/bin:$PATH"
 eval "$(jenv init -)"
 ```
+  - Run:
+    - `jenv doctor`
+    - `jenv enable-plugin export`
+    - `jenv enable-plugin maven`
+  - Add Java installations, e.g. adoptopenjdk via Homebrew:
+  - `jenv add /opt/homebrew/Cellar/openjdk@11/11.0.16.1/libexec/openjdk.jdk/Contents/Home`
+  - Set default version: `jenv global 11.0.16.1`
 - Maven
   - Homebrew installation: `brew install maven`
   - Make sure maven install location in path, e.g.: `/opt/homebrew/Cellar/maven/3.8.6`
