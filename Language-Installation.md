@@ -12,6 +12,7 @@
 
 # Java
 
+- Via Homebrew: `brew install openjdk@11`
 - Install `jenv` for multiple Java versions
   - `brew install jenv`
   - Add following to `.zshrc`:
