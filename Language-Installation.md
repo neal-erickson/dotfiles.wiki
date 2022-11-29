@@ -30,3 +30,11 @@ eval "$(jenv init -)"
 - Maven
   - Homebrew installation: `brew install maven`
   - Make sure maven install location in path, e.g.: `/opt/homebrew/Cellar/maven/3.8.6`
+
+# Python
+
+- Install `pyenv` (https://github.com/pyenv/pyenv#homebrew-in-macos)
+  - `brew update; brew install pyenv`
+  - `https://github.com/pyenv/pyenv#set-up-your-shell-environment-for-pyenv`
+  - Prerequisite: `xcode-select --install`
+  - Other dependencies for building: `brew install openssl readline sqlite3 xz zlib tcl-tk`
