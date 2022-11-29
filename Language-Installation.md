@@ -38,3 +38,6 @@ eval "$(jenv init -)"
   - `https://github.com/pyenv/pyenv#set-up-your-shell-environment-for-pyenv`
   - Prerequisite: `xcode-select --install`
   - Other dependencies for building: `brew install openssl readline sqlite3 xz zlib tcl-tk`
+- Install pyenv-virtualenv (https://github.com/pyenv/pyenv-virtualenv)
+  - `brew install pyenv-virtualenv`
+- Usage: https://realpython.com/intro-to-pyenv/
