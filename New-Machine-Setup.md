@@ -21,6 +21,12 @@ Host *
   IdentityFile ~/.ssh/id_rsa
 ```
 
+# Docker (M1)
+
+Without a Docker Desktop license, can install Rancher Desktop (https://docs.rancherdesktop.io/)
+- Kubernetes cluster not necessary
+- Will add its docker & docker-compose shims to PATH automatically
+
 # Miscellaneous Applications
 
 - Rectangle - Handy free window manager (replacement for Spectacle)
