@@ -54,3 +54,5 @@ Without a Docker Desktop license, can install Rancher Desktop (https://docs.ranc
   - ` Change "Modifier Keys" to switch Option and Command to make it match the laptop keyboard (see [here](http://osxdaily.com/2018/01/31/use-windows-pc-keyboard-mac-remap-option-command-keys/))
 - Always show hidden files:
   - Run: `defaults write com.apple.finder AppleShowAllFiles true; killall Finder`
+- Disable smart quotes:
+  - Disable in System Preferences -> Keyboard -> Text
