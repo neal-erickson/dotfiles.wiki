@@ -21,6 +21,9 @@ Host *
   IdentityFile ~/.ssh/id_rsa
 ```
 
+# Misc Packages
+- `tree` from Ubuntu: very handy (`brew install tree`)
+
 # Docker (M1)
 
 Without a Docker Desktop license, can install Rancher Desktop (https://docs.rancherdesktop.io/)
