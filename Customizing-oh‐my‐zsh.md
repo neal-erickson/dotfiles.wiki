@@ -11,6 +11,14 @@ drwxr-xr-x@ 24 neal.erickson  staff  768 Jul 19 15:10 diff-so-fancy/
 drwxr-xr-x   3 neal.erickson  staff   96 Jun 12  2023 example/
 ```
 
+# Plugins Used
+
+TODO: Complete
+## [diff-so-fancy](https://github.com/so-fancy/diff-so-fancy)
+
+Provides a better git diff experience. Added a pipe to it in my `git diff` alias `gd`.
+
+
 ## References
 
 - https://github.com/ohmyzsh/ohmyzsh/wiki/Customization#overriding-and-adding-plugins
