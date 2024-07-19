@@ -10,3 +10,8 @@ drwxr-xr-x   5 neal.erickson  staff  160 Mar 26 08:38 ../
 drwxr-xr-x@ 24 neal.erickson  staff  768 Jul 19 15:10 diff-so-fancy/
 drwxr-xr-x   3 neal.erickson  staff   96 Jun 12  2023 example/
 ```
+
+## References
+
+- https://github.com/ohmyzsh/ohmyzsh/wiki/Customization#overriding-and-adding-plugins
+- https://blog.larsbehrenberg.com/how-to-install-custom-plugins-and-themes-with-oh-my-zsh
