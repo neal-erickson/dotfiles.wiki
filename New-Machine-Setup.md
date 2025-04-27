@@ -59,3 +59,5 @@ Without a Docker Desktop license, can install Rancher Desktop (https://docs.ranc
   - Run: `defaults write com.apple.finder AppleShowAllFiles true; killall Finder`
 - Disable smart quotes:
   - Disable in System Preferences -> Keyboard -> Text
+- Keyboard: Text Replacements
+  - Add in ascii art https://github.com/dysfunc/ascii-emoji
