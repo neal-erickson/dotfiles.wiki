@@ -1,5 +1,7 @@
 # nvim kickstart
 
+Video demo: https://www.youtube.com/watch?v=stqUbv-5u2s
+
 Existing config: `~/.config/nvim/init.vim` (backed up to `~/dev/misc/nvim-init.vim`
 
 Was just this, deferring to my legacy `~/.vimrc`:
