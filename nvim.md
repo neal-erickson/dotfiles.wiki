@@ -16,6 +16,7 @@ Setting up nvim using the quickstart: https://github.com/nvim-lua/kickstart.nvim
 Blogs about it:
 - https://blog.epheme.re/software/nvim-kickstart.html
 - https://samiulsblog.com/upgrading-neovim-config-kickstart-nvim
+- https://lugh.ch/neovim-lessons-learned.html#imho-essential-extensions
 
 Other nvim frameworks to evaluate:
 - https://docs.astronvim.com/ (Less configuration, more oriented towards OOB)
