@@ -77,3 +77,6 @@ Without a Docker Desktop license, can install Rancher Desktop (https://docs.ranc
   - Disable in System Preferences -> Keyboard -> Text
 - Keyboard: Text Replacements
   - Add in ascii art https://github.com/dysfunc/ascii-emoji
+
+# Keyboard Text Replacements
+
