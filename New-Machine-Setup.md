@@ -32,8 +32,15 @@ Without a Docker Desktop license, can install Rancher Desktop (https://docs.ranc
 
 # Miscellaneous Applications
 
-- Rectangle - Handy free window manager (replacement for Spectacle)
+- Window manager: ShortCat - replacement for Rectangle (replacement for Spectacle)
 - [CheatSheet](https://www.mediaatelier.com/CheatSheet/) for displaying shortcuts
+
+# Work-related Applications
+
+- Postman 2
+- Docker Desktop
+- VSCode
+- Redis Insight
 
 # OS X Settings
 - Finder: Preferences: 
