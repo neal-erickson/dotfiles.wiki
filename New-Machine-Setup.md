@@ -21,6 +21,13 @@ Host *
   IdentityFile ~/.ssh/id_rsa
 ```
 
+### Terminal emulators
+
+- iTerm2: Classic OSX option, kind of clunky
+- alacritty: Godfather of modern minimal terminal emulators
+- kitty: Feature-rich, slower alacritty
+- ghostty: Newer mix of both, perhaps?
+
 # Misc Packages
 - `tree` from Ubuntu: very handy (`brew install tree`)
 
