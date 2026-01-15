@@ -29,7 +29,9 @@ Host *
 - ghostty: Newer mix of both, perhaps?
 
 # Misc Packages
-- `tree` from Ubuntu: very handy (`brew install tree`)
+- `tree` from Ubuntu: very handy for showing a file tree (`brew install tree`)
+- `htop`: Very fancy interactive `top` replacement (`brew install htop`)
+- `bat`: `cat` with syntax highlighting and line numbers (`brew install bat`)
 
 # Docker (M1)
 
