@@ -80,3 +80,19 @@ Without a Docker Desktop license, can install Rancher Desktop (https://docs.ranc
 
 # Keyboard Text Replacements
 
+| Replace | With |
+| --- | --- |
+| ascbear | ʕ•ᴥ•ʔ
+| confused | ¿ⓧ_ⓧﮌ
+| crying | ಥ﹏ಥ
+| disappointed | ಠ_ಠ
+| judge | {ಠʖಠ}
+| shades | (っ▀¯▀)つ
+| shruggie |  ¯\_(ツ)_/¯
+| singing | (っ•́｡•́)♪♬
+| tableflip | (╯°□°）╯︵ ┻━┻
+| tired | ( ͡ಠ ʖ̯ ͡ಠ)
+| wizard | (∩｀-´)⊃━☆ﾟ.*･｡ﾟ
+| worried | (´･_･`)
+| zombie | [¬º-°]¬
+ 
