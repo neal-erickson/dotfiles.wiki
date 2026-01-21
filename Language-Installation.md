@@ -41,3 +41,7 @@ eval "$(jenv init -)"
 - Install pyenv-virtualenv (https://github.com/pyenv/pyenv-virtualenv)
   - `brew install pyenv-virtualenv`
 - Usage: https://realpython.com/intro-to-pyenv/
+
+# Rust
+
+- Use `rustup` per [instructions](https://rust-lang.org/tools/install/)
