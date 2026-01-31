@@ -4,3 +4,6 @@
 * [fd](https://github.com/sharkdp/fd?tab=readme-ov-file#installation)
   * Fast file/directory traversal & search
   * Installs with `brew`
+* [bat](https://github.com/sharkdp/bat)
+  * Like `cat` with syntax highlighting
+  * Installs with `brew`
