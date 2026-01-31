@@ -7,3 +7,6 @@
 * [bat](https://github.com/sharkdp/bat)
   * Like `cat` with syntax highlighting
   * Installs with `brew`
+* [autojump](https://github.com/wting/autojump)
+  * Quick navigation command
+  * Installs with `brew`
