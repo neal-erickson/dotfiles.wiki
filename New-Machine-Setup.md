@@ -88,7 +88,9 @@ Without a Docker Desktop license, can install Rancher Desktop (https://docs.ranc
 | zzconfused | ¿ⓧ_ⓧﮌ
 | zzcrying | ಥ﹏ಥ
 | zzdisappoint | ಠ_ಠ
+| zzglory | ヽ(´ー｀)ノ
 | zzjudge | {ಠʖಠ}
+| zzshark | ( ˇ෴ˇ )
 | zzshades | (っ▀¯▀)つ
 | zzshrug |  ¯\_(ツ)_/¯
 | zzsing | (っ•́｡•́)♪♬
