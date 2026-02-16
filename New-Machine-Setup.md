@@ -77,22 +77,24 @@ Without a Docker Desktop license, can install Rancher Desktop (https://docs.ranc
   - Disable in System Preferences -> Keyboard -> Text
 - Keyboard: Text Replacements
   - Add in ascii art https://github.com/dysfunc/ascii-emoji
+- Swap Capslock to Esc for Vim happiness:
+  - Settings -> Keyboard -> Keyboard Shortcuts -> Modifier Keys -> map Capslock to Esc
 
 # Keyboard Text Replacements
 
 | Replace | With |
 | --- | --- |
-| ascbear | ʕ•ᴥ•ʔ
-| confused | ¿ⓧ_ⓧﮌ
-| crying | ಥ﹏ಥ
-| disappointed | ಠ_ಠ
-| judge | {ಠʖಠ}
-| shades | (っ▀¯▀)つ
-| shruggie |  ¯\_(ツ)_/¯
-| singing | (っ•́｡•́)♪♬
-| tableflip | (╯°□°）╯︵ ┻━┻
-| tired | ( ͡ಠ ʖ̯ ͡ಠ)
-| wizard | (∩｀-´)⊃━☆ﾟ.*･｡ﾟ
-| worried | (´･_･`)
-| zombie | [¬º-°]¬
+| zzbear | ʕ•ᴥ•ʔ
+| zzconfused | ¿ⓧ_ⓧﮌ
+| zzcrying | ಥ﹏ಥ
+| zzdisappoint | ಠ_ಠ
+| zzjudge | {ಠʖಠ}
+| zzshades | (っ▀¯▀)つ
+| zzshrug |  ¯\_(ツ)_/¯
+| zzsing | (っ•́｡•́)♪♬
+| zztableflip | (╯°□°）╯︵ ┻━┻
+| zztired | ( ͡ಠ ʖ̯ ͡ಠ)
+| zzwizard | (∩｀-´)⊃━☆ﾟ.*･｡ﾟ
+| zzworried | (´･_･`)
+| zzzombie | [¬º-°]¬
  
