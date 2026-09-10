@@ -82,6 +82,9 @@ Without a Docker Desktop license, can install Rancher Desktop (https://docs.ranc
 
 # Keyboard Text Replacements
 
+Sources:
+- https://asciimoji.com/
+
 | Replace | With |
 | --- | --- |
 | zzbear | ʕ•ᴥ•ʔ
@@ -90,13 +93,18 @@ Without a Docker Desktop license, can install Rancher Desktop (https://docs.ranc
 | zzdisappoint | ಠ_ಠ
 | zzglory | ヽ(´ー｀)ノ
 | zzjudge | {ಠʖಠ}
+| zzsad | ( ͡°ʖ̯ ͡°)
 | zzshark | ( ˇ෴ˇ )
 | zzshades | (っ▀¯▀)つ
 | zzshrug |  ¯\_(ツ)_/¯
 | zzsing | (っ•́｡•́)♪♬
+| zzsword | o()xxxx[{::::::::::::::::::>
 | zztableflip | (╯°□°）╯︵ ┻━┻
 | zztired | ( ͡ಠ ʖ̯ ͡ಠ)
+| zzunflip | ┬──┬ ノ(ò_óノ)
 | zzwizard | (∩｀-´)⊃━☆ﾟ.*･｡ﾟ
 | zzworried | (´･_･`)
+| zzwtf | (⊙＿⊙')
+| zzyolo | Yᵒᵘ Oᶰˡʸ Lᶤᵛᵉ Oᶰᶜᵉ
 | zzzombie | [¬º-°]¬
  
