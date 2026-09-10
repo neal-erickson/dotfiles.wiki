@@ -13,7 +13,7 @@ Sources:
 | zzcrying | ಥ﹏ಥ
 | *zzdance | ᕕ(⌐■_■)ᕗ ♪♬
 | *zzdepress | (︶︹︶)
-| *zzderp | (ﾉ☉ヮ⚆)ﾉ ⌒*:･ﾟ✧ | doesn't seem to work
+| *zzderp | (ﾉ☉ヮ⚆)ﾉ | doesn't seem to work
 | zzdisappoint | ಠ_ಠ
 | *zzeyeroll | (◔_◔)
 | *zzfight | (ง •̀_•́)ง
@@ -27,7 +27,6 @@ Sources:
 | *zzrageflip | (ノಠ益ಠ)ノ彡┻━┻
 | *zzriot | ୧༼ಠ益ಠ༽୨
 | *zzsad | ( ͡°ʖ̯ ͡°)
-| zzshark | ( ˇ෴ˇ )
 | zzshades | (っ▀¯▀)つ
 | zzshrug | ¯\_(ツ)_/¯ | always renders wrong
 | zzsing | (っ•́｡•́)♪♬
