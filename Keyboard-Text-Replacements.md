@@ -1,5 +1,3 @@
-# Keyboard Text Replacements
-
 In OSX, configured in the Settings -> Keyboard -> Text Replacements menu. By hand, unfortunately.
 
 Sources:
