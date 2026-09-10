@@ -101,6 +101,7 @@ Sources:
 | zzglory | ヽ(´ー｀)ノ
 | zzjudge | {ಠʖಠ}
 | zznuclear | ☢
+| zzomg | ◕_◕
 | zzpoint | (☞ﾟヮﾟ)☞
 | zzrageflip | (ノಠ益ಠ)ノ彡┻━┻
 | zzriot | ୧༼ಠ益ಠ༽୨
