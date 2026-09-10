@@ -6,8 +6,8 @@ Sources:
 - https://en.wikipedia.org/wiki/List_of_emoticons
 
 
-| Replace | With |
-| --- | --- |
+| Replace | With | Notes |
+| --- | --- | --- |
 | zzbear | `ʕ•ᴥ•ʔ`
 | zzconfused | ¿ⓧ_ⓧﮌ
 | zzcrying | ಥ﹏ಥ
