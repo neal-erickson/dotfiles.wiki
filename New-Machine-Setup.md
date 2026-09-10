@@ -84,6 +84,7 @@ Without a Docker Desktop license, can install Rancher Desktop (https://docs.ranc
 
 Sources:
 - https://asciimoji.com/
+- https://emojicombos.com/ASCII-Emoticons
 
 | Replace | With |
 | --- | --- |
