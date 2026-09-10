@@ -87,12 +87,23 @@ Sources:
 
 | Replace | With |
 | --- | --- |
-| zzbear | ʕ•ᴥ•ʔ
+| zzbear | `ʕ•ᴥ•ʔ`
 | zzconfused | ¿ⓧ_ⓧﮌ
 | zzcrying | ಥ﹏ಥ
+| zzdance | ᕕ(⌐■_■)ᕗ ♪♬
+| zzdepress | (︶︹︶)
+| zzderp | (ﾉ☉ヮ⚆)ﾉ ⌒*:･ﾟ✧
 | zzdisappoint | ಠ_ಠ
+| zzeyeroll | (◔_◔)
+| zzfight | (ง •̀_•́)ง
+| zzflat | ._.
+| zzgimme | ༼ つ ◕_◕ ༽つ
 | zzglory | ヽ(´ー｀)ノ
 | zzjudge | {ಠʖಠ}
+| zznuclear | ☢
+| zzpoint | (☞ﾟヮﾟ)☞
+| zzrageflip | (ノಠ益ಠ)ノ彡┻━┻
+| zzriot | ୧༼ಠ益ಠ༽୨
 | zzsad | ( ͡°ʖ̯ ͡°)
 | zzshark | ( ˇ෴ˇ )
 | zzshades | (っ▀¯▀)つ
