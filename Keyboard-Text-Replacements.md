@@ -1,1 +1,42 @@
-TODO
+# Keyboard Text Replacements
+
+In OSX, configured in the Settings -> Keyboard -> Text Replacements menu. By hand, unfortunately.
+
+Sources:
+- https://asciimoji.com/
+- https://emojicombos.com/ASCII-Emoticons
+
+| Replace | With |
+| --- | --- |
+| zzbear | `ʕ•ᴥ•ʔ`
+| zzconfused | ¿ⓧ_ⓧﮌ
+| zzcrying | ಥ﹏ಥ
+| *zzdance | ᕕ(⌐■_■)ᕗ ♪♬
+| *zzdepress | (︶︹︶)
+| *zzderp | (ﾉ☉ヮ⚆)ﾉ ⌒*:･ﾟ✧
+| zzdisappoint | ಠ_ಠ
+| *zzeyeroll | (◔_◔)
+| *zzfight | (ง •̀_•́)ง
+| *zzflat | ._.
+| *zzgimme | ༼ つ ◕_◕ ༽つ
+| zzglory | ヽ(´ー｀)ノ
+| zzjudge | {ಠʖಠ}
+| *zznuclear | ☢
+| *zzomg | ◕_◕
+| *zzpoint | (☞ﾟヮﾟ)☞
+| *zzrageflip | (ノಠ益ಠ)ノ彡┻━┻
+| *zzriot | ୧༼ಠ益ಠ༽୨
+| *zzsad | ( ͡°ʖ̯ ͡°)
+| zzshark | ( ˇ෴ˇ )
+| zzshades | (っ▀¯▀)つ
+| zzshrug |  ¯\_(ツ)_/¯
+| zzsing | (っ•́｡•́)♪♬
+| *zzsword | o()xxxx[{::::::::::::::::::>
+| zztableflip | (╯°□°）╯︵ ┻━┻
+| zztired | ( ͡ಠ ʖ̯ ͡ಠ)
+| *zzunflip | ┬──┬ ノ(ò_óノ)
+| zzworried | (´･_･`)
+| *zzwtf | (⊙＿⊙')
+| *zzyolo | Yᵒᵘ Oᶰˡʸ Lᶤᵛᵉ Oᶰᶜᵉ
+| zzzombie | [¬º-°]¬
+
