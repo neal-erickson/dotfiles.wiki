@@ -35,7 +35,7 @@ Sources:
 | zztired | ( ͡ಠ ʖ̯ ͡ಠ)
 | *zzunflip | ┬──┬ ノ(ò_óノ)
 | zzworried | (´･_･`)
-| *zzwizard | ╰( ͡° ͜ʖ ͡° )つ──☆*:・ﾟ 
+| *zzwizard | ╰( ͡° ͜ʖ ͡° )つ──☆*:・ﾟ | looks weird in editor, renders fine
 | *zzwtf | (⊙＿⊙')
 | *zzyolo | Yᵒᵘ Oᶰˡʸ Lᶤᵛᵉ Oᶰᶜᵉ
 | zzzombie | [¬º-°]¬
