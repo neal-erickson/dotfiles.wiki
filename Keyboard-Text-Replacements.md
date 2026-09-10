@@ -13,7 +13,7 @@ Sources:
 | zzcrying | ಥ﹏ಥ
 | *zzdance | ᕕ(⌐■_■)ᕗ ♪♬
 | *zzdepress | (︶︹︶)
-| *zzderp | (ﾉ☉ヮ⚆)ﾉ | doesn't seem to work
+| *zzderp | (ﾉ☉ヮ⚆)ﾉ | Had to remove glitter at end
 | zzdisappoint | ಠ_ಠ
 | *zzeyeroll | (◔_◔)
 | *zzfight | (ง •̀_•́)ง
@@ -35,6 +35,7 @@ Sources:
 | zztired | ( ͡ಠ ʖ̯ ͡ಠ)
 | *zzunflip | ┬──┬ ノ(ò_óノ)
 | zzworried | (´･_･`)
+| *zzwizard | ╰( ͡° ͜ʖ ͡° )つ──☆*:・ﾟ 
 | *zzwtf | (⊙＿⊙')
 | *zzyolo | Yᵒᵘ Oᶰˡʸ Lᶤᵛᵉ Oᶰᶜᵉ
 | zzzombie | [¬º-°]¬
