@@ -5,6 +5,7 @@ Sources:
 - https://emojicombos.com/ASCII-Emoticons
 - https://en.wikipedia.org/wiki/List_of_emoticons
 
+### Replacements
 
 | Replace | With | Notes |
 | --- | --- | --- |
@@ -44,9 +45,12 @@ Sources:
 
 ***
 
+### Setting up a shortcut
+
 The UI positioning for System Settings changed in newer macOS versions like macOS Tahoe, which breaks fragile GUI scripting (like click button).
 The best way to do this in the Shortcuts app is to completely skip AppleScript and use macOS's native System Preferences URL Scheme instead. This directly targets the Text Replacements menu without relying on simulation clicks. [1, 2] 
-## The Best Fix: Use the Natively Built-in "Open URL" Action
+
+The Best Fix: Use the Natively Built-in "Open URL" Action
 
    1. Open the Shortcuts app.
    2. Edit your shortcut (or create a new one by clicking +).
@@ -56,7 +60,8 @@ The best way to do this in the Shortcuts app is to completely skip AppleScript a
    5. Assign your keyboard shortcut in the Shortcut Details sidebar panel. [1] 
 
 ------------------------------
-## Alternative: Fixed AppleScript for the Shortcuts App
+Alternative: Fixed AppleScript for the Shortcuts App
+
 If you still prefer using a Run AppleScript action block inside the Shortcuts app, use this modernized shell-command approach, which will safely launch the sheet on macOS Tahoe: [1] 
 
 on run {input, parameters}
