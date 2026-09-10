@@ -3,6 +3,8 @@ In OSX, configured in the Settings -> Keyboard -> Text Replacements menu. By han
 Sources:
 - https://asciimoji.com/
 - https://emojicombos.com/ASCII-Emoticons
+- https://en.wikipedia.org/wiki/List_of_emoticons
+
 
 | Replace | With |
 | --- | --- |
@@ -27,7 +29,7 @@ Sources:
 | *zzsad | ( ͡°ʖ̯ ͡°)
 | zzshark | ( ˇ෴ˇ )
 | zzshades | (っ▀¯▀)つ
-| zzshrug |  ¯\_(ツ)_/¯
+| zzshrug | ¯\_(ツ)_/¯
 | zzsing | (っ•́｡•́)♪♬
 | *zzsword | o()xxxx[{::::::::::::::::::>
 | zztableflip | (╯°□°）╯︵ ┻━┻
