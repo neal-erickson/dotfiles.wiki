@@ -21,6 +21,7 @@ Sources:
 | *zzgimme | ༼ つ ◕_◕ ༽つ
 | zzglory | ヽ(´ー｀)ノ
 | zzjudge | {ಠʖಠ}
+| zzloading | ███▒▒▒▒▒▒▒
 | *zznuclear | ☢
 | *zzomg | ◕_◕
 | *zzpoint | (☞ﾟヮﾟ)☞
