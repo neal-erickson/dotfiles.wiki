@@ -12,34 +12,34 @@ Sources:
 | zzbear | `ʕ•ᴥ•ʔ`
 | zzconfused | ¿ⓧ_ⓧﮌ
 | zzcrying | ಥ﹏ಥ
-| *zzdance | ᕕ(⌐■_■)ᕗ ♪♬
-| *zzdepress | (︶︹︶)
-| *zzderp | (ﾉ☉ヮ⚆)ﾉ | Had to remove glitter at end
+| zzdance | ᕕ(⌐■_■)ᕗ ♪♬
+| zzdepress | (︶︹︶)
+| zzderp | (ﾉ☉ヮ⚆)ﾉ | Had to remove glitter at end
 | zzdisappoint | ಠ_ಠ
-| *zzeyeroll | (◔_◔)
-| *zzfight | (ง •̀_•́)ง
-| *zzflat | ._.
-| *zzgimme | ༼ つ ◕_◕ ༽つ
+| zzeyeroll | (◔_◔)
+| zzfight | (ง •̀_•́)ง
+| zzflat | ._.
+| zzgimme | ༼ つ ◕_◕ ༽つ
 | zzglory | ヽ(´ー｀)ノ
 | zzjudge | {ಠʖಠ}
 | zzloading | ███▒▒▒▒▒▒▒
-| *zznuclear | ☢
-| *zzomg | ◕_◕
-| *zzpoint | (☞ﾟヮﾟ)☞
-| *zzrageflip | (ノಠ益ಠ)ノ彡┻━┻
-| *zzriot | ୧༼ಠ益ಠ༽୨
-| *zzsad | ( ͡°ʖ̯ ͡°)
+| zznuclear | ☢
+| zzomg | ◕_◕
+| zzpoint | (☞ﾟヮﾟ)☞
+| zzrageflip | (ノಠ益ಠ)ノ彡┻━┻
+| zzriot | ୧༼ಠ益ಠ༽୨
+| zzsad | ( ͡°ʖ̯ ͡°)
 | zzshades | (っ▀¯▀)つ
 | zzshrug | ¯\_(ツ)_/¯ | always renders wrong
 | zzsing | (っ•́｡•́)♪♬
-| *zzsword | o()xxxx[{::::::::::::::::::>
+| zzsword | o()xxxx[{::::::::::::::::::>
 | zztableflip | (╯°□°）╯︵ ┻━┻
 | zztired | ( ͡ಠ ʖ̯ ͡ಠ)
-| *zzunflip | ┬──┬ ノ(ò_óノ)
+| zzunflip | ┬──┬ ノ(ò_óノ)
 | zzworried | (´･_･`)
-| *zzwizard | ╰( ͡° ͜ʖ ͡° )つ──☆*:・ﾟ | looks weird in editor, renders fine
-| *zzwtf | (⊙＿⊙')
-| *zzyolo | Yᵒᵘ Oᶰˡʸ Lᶤᵛᵉ Oᶰᶜᵉ
+| zzwizard | ╰( ͡° ͜ʖ ͡° )つ──☆*:・ﾟ | looks weird in editor, renders fine
+| zzwtf | (⊙＿⊙')
+| zzyolo | Yᵒᵘ Oᶰˡʸ Lᶤᵛᵉ Oᶰᶜᵉ
 | zzzombie | [¬º-°]¬
 
 
